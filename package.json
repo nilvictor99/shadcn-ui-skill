@@ -1,0 +1,35 @@
+{
+  "name": "shadcn-ui-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A cautious, reusable shadcn/ui interface skill covering components, themes, and forms for coding agents.",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "bin": {
+    "shadcn-ui-skill": "./bin/shadcn-ui-skill.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "SKILL.md",
+    "rules/",
+    "examples/",
+    "templates/",
+    "anti-patterns/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "typecheck:examples": "tsc --noEmit -p tests/fixtures/tsconfig.json",
+    "check": "npm test && npm run typecheck:examples"
+  },
+  "devDependencies": {
+    "@hookform/resolvers": "7.0.10",
+    "@types/react": "19.3.3",
+    "react": "19.3.1",
+    "react-hook-form": "7.92.0",
+    "typescript": "7.0.2",
+    "zod": "4.6.7"
+  }
+}
